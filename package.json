@@ -1,0 +1,20 @@
+{
+  "name": "21l-short-url",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.7.3",
+    "nanoid": "^5.1.16",
+    "nodemon": "^3.1.14",
+    "shortid": "^2.2.17"
+  }
+}
